@@ -1,13 +1,13 @@
 package com.capgemini.training.programmingelement;
 import java.util.Scanner;
-class EmployeeBonus {
- public static void main(String[] args) {
-  Scanner sc=new Scanner(System.in);
-  double salary=sc.nextDouble();
-  int years=sc.nextInt();
-  double bonus=years>5?salary*0.05:0;
-  System.out.println("Bonus = "+bonus);
-  System.out.println("Salary after bonus = "+(salary+bonus));
-  sc.close();
- }
+public class EmployeeBonus {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter salary: ");
+        double salary = sc.nextDouble();
+        System.out.print("Enter years of service: ");
+        int years = sc.nextInt();
+        double bonus = years > 5 ? salary * 0.05 : 0;
+        System.out.println("Bonus amount: " + bonus);
+    }
 }

@@ -1,24 +1,9 @@
-\# BridgeLabz Training
+### 23-12-2026
+Main Topic: Level 2 Programming Elements - Loops
 
-
-
-\## Daily Log
-
-
-
-\### 23-12-2026
-
-\*\*Main Topic:\*\* Java Control Flow and Looping Statements
-
-
-
-\- Practiced `while` and `for` loops.
-
-\- Implemented countdown and summation programs.
-
-\- Practiced factorial calculation and odd-even number identification.
-
-\- Implemented employee bonus calculation and multiplication tables.
-
-\- Compiled and verified programs using Maven with Java 17.
-
+- Practiced odd and even number identification.
+- Implemented employee bonus and multiplication table programs.
+- Practiced FizzBuzz using for and while loops.
+- Implemented youngest and tallest friend identification.
+- Practiced factors and greatest factor programs.
+- Implemented multiples below 100 and power calculation using for and while loops.

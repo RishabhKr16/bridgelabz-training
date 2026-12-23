@@ -1,8 +1,10 @@
 package com.capgemini.training.programmingelement;
-class MultiplicationTable {
- public static void main(String[] args) {
-  for(int n=6;n<=9;n++) {
-   for(int i=1;i<=10;i++) System.out.println(n+" x "+i+" = "+(n*i));
-  }
- }
+import java.util.Scanner;
+public class MultiplicationTable {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter number: ");
+        int number = sc.nextInt();
+        for (int i = 6; i <= 9; i++) System.out.println(number + " * " + i + " = " + (number * i));
+    }
 }
