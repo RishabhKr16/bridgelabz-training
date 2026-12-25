@@ -1,14 +1,32 @@
+package com.capgemini.training.programmingelement;
+
 import java.util.Scanner;
-class VotingEligibility {
+
+public class VotingEligibility {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
+        int[] ages = new int[10];
 
-        int age = input.nextInt();
+        // Read and validate the ages of ten students.
+        for (int i = 0; i < ages.length; i++) {
+            System.out.print("Enter age of student " + (i + 1) + ": ");
+            ages[i] = input.nextInt();
 
-        boolean isEligible = age >= 18;
+            if (ages[i] < 0) {
+                System.out.println("Invalid age.");
+                input.close();
+                return;
+            }
+        }
 
-        System.out.println("Is the person eligible to vote? " + isEligible);
-
+        // Check voting eligibility for each student.
+        for (int i = 0; i < ages.length; i++) {
+            if (ages[i] >= 18) {
+                System.out.println("The student with age " + ages[i] + " can vote.");
+            } else {
+                System.out.println("The student with age " + ages[i] + " cannot vote.");
+            }
+        }
         input.close();
     }
 }
