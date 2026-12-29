@@ -13,3 +13,4 @@ Daily practice and assignments from the Capgemini training.
 | 22-12-2026 | programmingelement | Programming Elements practice | Type conversion errors |
 | 23-12-2026 | controlflow | Control Flow practice | Loop logic errors |
 | 24-12-2026 | arrays | Arrays practice | Array indexing errors |
+| 26-12-2026 | methods | Methods practice | Some logical errors |
